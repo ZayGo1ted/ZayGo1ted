@@ -1,0 +1,6 @@
+{
+  "name": "Ali's Chicken",
+  "description": "B2B poultry wholesale business invoice and management app",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
